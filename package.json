@@ -1,0 +1,28 @@
+{
+  "name": "MyProject",
+  "version": "0.0.1",
+  "description": "Awesome project developed with TypeORM.",
+  "type": "commonjs",
+  "dependencies": {
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "express": "^4.22.1",
+    "moment": "^2.30.1",
+    "mysql2": "^3.20.0",
+    "reflect-metadata": "^0.1.14",
+    "routing-controllers": "^0.11.3",
+    "typedi": "^0.10.0",
+    "typeorm": "^0.3.28",
+    "typeorm-typedi-extensions": "^0.4.1"
+  },
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/index.ts"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/moment": "^2.11.29",
+    "@types/node": "^25.5.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2"
+  }
+}
