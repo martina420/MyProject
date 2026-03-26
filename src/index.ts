@@ -31,7 +31,7 @@ AppDataSource.initialize().then(async () => {
         res.json(updateUser);
     });
 
-    //  API:Delete user
+    //  API: Delete user
     app.delete("/users/:id", async (req, res) => {
     try {
         const id = Number(req.params.id);
@@ -43,7 +43,7 @@ AppDataSource.initialize().then(async () => {
         res.json({ message: "User deleted successfully" });
 
     } catch (error) {
-        res.status(500).json({ message: "Delete failed" });
+        res.status(500).json({ message: "Unable to delete user" });
     }
 });
 
